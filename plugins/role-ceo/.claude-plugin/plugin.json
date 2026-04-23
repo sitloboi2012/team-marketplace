@@ -1,0 +1,8 @@
+{
+  "name": "role-ceo",
+  "description": "CEO overlay: strategy checks, board and investor updates, 1:1 prep, weekly vision sweeps. Requires team-core.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Team"
+  }
+}

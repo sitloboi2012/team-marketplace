@@ -1,0 +1,8 @@
+{
+  "name": "role-pgm",
+  "description": "Project / Program Manager overlay: status reports, risk tracking, async standup digests, owner nudges. Requires team-core.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Team"
+  }
+}

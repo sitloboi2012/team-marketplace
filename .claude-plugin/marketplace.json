@@ -1,0 +1,35 @@
+{
+  "name": "team-marketplace",
+  "owner": {
+    "name": "Team"
+  },
+  "metadata": {
+    "description": "Internal Claude Code plugins for our team: shared MCPs, skills, and role-specialized assistants for CEO, Product Manager, and Project/Program Manager workflows."
+  },
+  "plugins": [
+    {
+      "name": "team-core",
+      "description": "Shared baseline for everyone: Notion, Slack, Google Workspace, and Fathom MCPs, plus day-to-day skills (standup, meeting recap, email drafting, scheduling, Slack search) and team operating rules. Also bundles Apache-licensed Anthropic skills: internal-comms, mcp-builder, skill-creator.",
+      "category": "productivity",
+      "source": "./plugins/team-core"
+    },
+    {
+      "name": "role-pm",
+      "description": "Product Manager overlay: spec drafting, feature triage, release notes, stakeholder updates. Requires team-core.",
+      "category": "productivity",
+      "source": "./plugins/role-pm"
+    },
+    {
+      "name": "role-pgm",
+      "description": "Project / Program Manager overlay: status reports, risk log, async standup digests, owner nudges. Requires team-core.",
+      "category": "productivity",
+      "source": "./plugins/role-pgm"
+    },
+    {
+      "name": "role-ceo",
+      "description": "CEO overlay: strategy checks, board/investor updates, 1:1 prep, weekly vision sweeps. Requires team-core.",
+      "category": "productivity",
+      "source": "./plugins/role-ceo"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "notion": {
+    "type": "http",
+    "url": "https://mcp.notion.com/mcp"
+  },
+  "slack": {
+    "type": "http",
+    "url": "https://mcp.slack.com/mcp"
+  },
+  "fathom": {
+    "type": "http",
+    "url": "https://api.fathom.ai/mcp"
+  },
+  "google-workspace": {
+    "command": "uvx",
+    "args": ["workspace-mcp"],
+    "env": {
+      "GOOGLE_OAUTH_CLIENT_ID": "${GOOGLE_OAUTH_CLIENT_ID}",
+      "GOOGLE_OAUTH_CLIENT_SECRET": "${GOOGLE_OAUTH_CLIENT_SECRET}"
+    }
+  },
+  "context7": {
+      "command": "npx",
+      "args": ["-y", "@upstash/context7-mcp"]
+  },
+  "fetch": {
+      "command": "uvx",
+      "args": ["mcp-server-fetch"]
+  }
+}

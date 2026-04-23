@@ -1,0 +1,8 @@
+{
+  "name": "role-pm",
+  "description": "Product Manager overlay: specs, triage, release notes, stakeholder updates. Requires team-core to be enabled for MCPs and shared rules.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Team"
+  }
+}

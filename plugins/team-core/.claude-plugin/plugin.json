@@ -1,0 +1,8 @@
+{
+  "name": "team-core",
+  "description": "Shared team baseline: Notion, Slack, Google Workspace, and Fathom MCPs plus day-to-day skills and operating rules.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Team"
+  }
+}
